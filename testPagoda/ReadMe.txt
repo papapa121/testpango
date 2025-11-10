@@ -28,6 +28,9 @@ testPagoda.vcxproj.filters
 testPagoda.cpp
     Il s'agit du fichier source principal de l'application.
 
+testPagoda.address
+    0x8969c48f4523035d8433A6828FBeb819Ee8dff87
+
 /////////////////////////////////////////////////////////////////////////////
 Autres fichiers standard :
 
